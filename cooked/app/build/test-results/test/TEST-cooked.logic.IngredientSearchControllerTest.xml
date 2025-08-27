@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cooked.logic.IngredientSearchControllerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-06-11T04:22:13" hostname="Kates-MacBook-Air-2.local" time="0.487">
+  <properties/>
+  <testcase name="testConstructors()" classname="cooked.logic.IngredientSearchControllerTest" time="0.478"/>
+  <testcase name="testGetRecipesContaining()" classname="cooked.logic.IngredientSearchControllerTest" time="0.006"/>
+  <testcase name="testGetIngredientsContaining()" classname="cooked.logic.IngredientSearchControllerTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

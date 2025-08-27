@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cooked.logic.RecipeMadeTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-06-11T04:22:14" hostname="Kates-MacBook-Air-2.local" time="0.052">
+  <properties/>
+  <testcase name="testForceRemoveIngredientsFromPantry_editQuantity()" classname="cooked.logic.RecipeMadeTest" time="0.046"/>
+  <testcase name="testForceRemoveIngredientsFromPantry_removeItem()" classname="cooked.logic.RecipeMadeTest" time="0.002"/>
+  <testcase name="testInvalidPantryItem()" classname="cooked.logic.RecipeMadeTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

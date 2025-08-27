@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cooked.logic.RecipeControllerTest" tests="6" skipped="0" failures="6" errors="0" timestamp="2025-06-11T04:22:14" hostname="Kates-MacBook-Air-2.local" time="0.011">
+  <properties/>
+  <testcase name="testGetRecipeByName()" classname="cooked.logic.RecipeControllerTest" time="0.005">
+    <failure message="cooked.exceptions.InvalidUnitException: Invalid unit type: sticks" type="cooked.exceptions.InvalidUnitException">cooked.exceptions.InvalidUnitException: Invalid unit type: sticks
+	at app//cooked.objects.UnitType.fromString(UnitType.java:36)
+	at app//cooked.persistence.stub.IngredientStub.addTestIngredients(IngredientStub.java:87)
+	at app//cooked.persistence.stub.IngredientStub.&lt;init&gt;(IngredientStub.java:24)
+	at app//cooked.logic.RecipeControllerTest.initialize(RecipeControllerTest.java:60)
+	at java.base@21.0.7/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base@21.0.7/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.7/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="testConstructors()" classname="cooked.logic.RecipeControllerTest" time="0.0">
+    <failure message="cooked.exceptions.InvalidUnitException: Invalid unit type: sticks" type="cooked.exceptions.InvalidUnitException">cooked.exceptions.InvalidUnitException: Invalid unit type: sticks
+	at app//cooked.objects.UnitType.fromString(UnitType.java:36)
+	at app//cooked.persistence.stub.IngredientStub.addTestIngredients(IngredientStub.java:87)
+	at app//cooked.persistence.stub.IngredientStub.&lt;init&gt;(IngredientStub.java:24)
+	at app//cooked.logic.RecipeControllerTest.initialize(RecipeControllerTest.java:60)
+	at java.base@21.0.7/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base@21.0.7/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.7/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="testGetRecipesContaining()" classname="cooked.logic.RecipeControllerTest" time="0.0">
+    <failure message="cooked.exceptions.InvalidUnitException: Invalid unit type: sticks" type="cooked.exceptions.InvalidUnitException">cooked.exceptions.InvalidUnitException: Invalid unit type: sticks
+	at app//cooked.objects.UnitType.fromString(UnitType.java:36)
+	at app//cooked.persistence.stub.IngredientStub.addTestIngredients(IngredientStub.java:87)
+	at app//cooked.persistence.stub.IngredientStub.&lt;init&gt;(IngredientStub.java:24)
+	at app//cooked.logic.RecipeControllerTest.initialize(RecipeControllerTest.java:60)
+	at java.base@21.0.7/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base@21.0.7/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.7/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="testHandleNewRecipe()" classname="cooked.logic.RecipeControllerTest" time="0.001">
+    <failure message="cooked.exceptions.InvalidUnitException: Invalid unit type: sticks" type="cooked.exceptions.InvalidUnitException">cooked.exceptions.InvalidUnitException: Invalid unit type: sticks
+	at app//cooked.objects.UnitType.fromString(UnitType.java:36)
+	at app//cooked.persistence.stub.IngredientStub.addTestIngredients(IngredientStub.java:87)
+	at app//cooked.persistence.stub.IngredientStub.&lt;init&gt;(IngredientStub.java:24)
+	at app//cooked.logic.RecipeControllerTest.initialize(RecipeControllerTest.java:60)
+	at java.base@21.0.7/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base@21.0.7/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.7/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="testHandleDeleteRecipe()" classname="cooked.logic.RecipeControllerTest" time="0.001">
+    <failure message="cooked.exceptions.InvalidUnitException: Invalid unit type: sticks" type="cooked.exceptions.InvalidUnitException">cooked.exceptions.InvalidUnitException: Invalid unit type: sticks
+	at app//cooked.objects.UnitType.fromString(UnitType.java:36)
+	at app//cooked.persistence.stub.IngredientStub.addTestIngredients(IngredientStub.java:87)
+	at app//cooked.persistence.stub.IngredientStub.&lt;init&gt;(IngredientStub.java:24)
+	at app//cooked.logic.RecipeControllerTest.initialize(RecipeControllerTest.java:60)
+	at java.base@21.0.7/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base@21.0.7/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.7/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="testGetAllUserRecipes()" classname="cooked.logic.RecipeControllerTest" time="0.001">
+    <failure message="cooked.exceptions.InvalidUnitException: Invalid unit type: sticks" type="cooked.exceptions.InvalidUnitException">cooked.exceptions.InvalidUnitException: Invalid unit type: sticks
+	at app//cooked.objects.UnitType.fromString(UnitType.java:36)
+	at app//cooked.persistence.stub.IngredientStub.addTestIngredients(IngredientStub.java:87)
+	at app//cooked.persistence.stub.IngredientStub.&lt;init&gt;(IngredientStub.java:24)
+	at app//cooked.logic.RecipeControllerTest.initialize(RecipeControllerTest.java:60)
+	at java.base@21.0.7/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base@21.0.7/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.7/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <system-out><![CDATA[hello
+hello
+hello
+hello
+hello
+hello
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

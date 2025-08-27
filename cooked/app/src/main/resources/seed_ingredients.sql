@@ -1,0 +1,16 @@
+BEGIN TRANSACTION;
+INSERT OR IGNORE INTO ingredients (ingredientName, unitType) VALUES ('Tomato', '(large)');
+INSERT OR IGNORE INTO ingredients (ingredientName, unitType) VALUES ('Milk', 'cup');
+INSERT OR IGNORE INTO ingredients (ingredientName, unitType) VALUES ('Flour', 'cup');
+INSERT OR IGNORE INTO ingredients (ingredientName, unitType) VALUES ('Oil', 'tbsp');
+INSERT OR IGNORE INTO ingredients (ingredientName, unitType) VALUES ('Pasta', 'cup');
+INSERT OR IGNORE INTO ingredients (ingredientName, unitType) VALUES ('Chedder Cheese', 'cup');
+INSERT OR IGNORE INTO ingredients (ingredientName, unitType) VALUES ('Celery', 'stick');
+INSERT OR IGNORE INTO ingredients (ingredientName, unitType) VALUES ('Egg', '(large)');
+INSERT OR IGNORE INTO ingredients (ingredientName, unitType) VALUES ('Sugar', 'tbsp');
+INSERT OR IGNORE INTO ingredients (ingredientName, unitType) VALUES ('Salt', 'tsp');
+INSERT OR IGNORE INTO ingredients (ingredientName, unitType) VALUES ('Black Pepper', 'tsp');
+INSERT OR IGNORE INTO ingredients (ingredientName, unitType) VALUES ('Lard', 'g');
+INSERT OR IGNORE INTO ingredients (ingredientName, unitType) VALUES ('Butter', 'cup');
+INSERT OR IGNORE INTO ingredients (ingredientName, unitType) VALUES ('Macaroni', 'cup');
+COMMIT;

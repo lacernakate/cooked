@@ -1,0 +1,14 @@
+BEGIN TRANSACTION;
+INSERT OR IGNORE INTO ingredientInRecipe (ingredientName, recipeName, amount) VALUES ('Flour', 'Bannock', 200);
+INSERT OR IGNORE INTO ingredientInRecipe (ingredientName, recipeName, amount) VALUES ('Salt', 'Bannock', 10);
+INSERT OR IGNORE INTO ingredientInRecipe (ingredientName, recipeName, amount) VALUES ('Sugar', 'Bannock', 3);
+INSERT OR IGNORE INTO ingredientInRecipe (ingredientName, recipeName, amount) VALUES ('Lard', 'Bannock', 50);
+INSERT OR IGNORE INTO ingredientInRecipe (ingredientName, recipeName, amount) VALUES ('Macaroni', 'Mac and Cheese', 3);
+INSERT OR IGNORE INTO ingredientInRecipe (ingredientName, recipeName, amount) VALUES ('Milk', 'Mac and Cheese', 1);
+INSERT OR IGNORE INTO ingredientInRecipe (ingredientName, recipeName, amount) VALUES ('Chedder Cheese', 'Mac and Cheese', 1);
+INSERT OR IGNORE INTO ingredientInRecipe (ingredientName, recipeName, amount) VALUES ('Egg', 'Scrambled Eggs', 2);
+INSERT OR IGNORE INTO ingredientInRecipe (ingredientName, recipeName, amount) VALUES ('Oil', 'Scrambled Eggs', 10);
+INSERT OR IGNORE INTO ingredientInRecipe (ingredientName, recipeName, amount) VALUES ('Butter', 'Scrambled Eggs', 0.25);
+INSERT OR IGNORE INTO ingredientInRecipe (ingredientName, recipeName, amount) VALUES ('Salt', 'Scrambled Eggs', 10);
+INSERT OR IGNORE INTO ingredientInRecipe (ingredientName, recipeName, amount) VALUES ('Black Pepper', 'Scrambled Eggs', 10);
+COMMIT;

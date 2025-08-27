@@ -1,0 +1,5 @@
+BEGIN TRANSACTION;
+INSERT OR IGNORE INTO recipes (recipeName, description, instructions, isUserOwned) VALUES ('Bannock', 'Hard crunchy exterior with a rich flavour', 'Put flour, water, salt, sugar, and lard into a bowl. Mix them all up. Roll into sheet. Put into oven on 345C for 10mins. Enjoy!',0);
+INSERT OR IGNORE INTO recipes (recipeName, description, instructions, isUserOwned) VALUES ('Mac and Cheese', 'Creamy cheesy meal', 'Boil water in a medium pot, and cook macaroni until el dente (~10mins). In a pan, put shredded cheese and milk until fully incorporated. Mix together macoroni and cheese. You''re done!',0);
+INSERT OR IGNORE INTO recipes (recipeName, description, instructions, isUserOwned) VALUES ('Scrambled Eggs', 'Quick and yummy breakfast', 'Put a pan on the stove on medium heat. Oil pan so eggs don''t stick. Crack open eggs and put them in the pan Ecorporate some butter, season with salt and pepper, and stir it up until to desired consistency. Enjoy your hard work!',0);
+COMMIT;

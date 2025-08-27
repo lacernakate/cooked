@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cooked.logic.PantryControllerTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2025-06-11T04:22:14" hostname="Kates-MacBook-Air-2.local" time="0.008">
+  <properties/>
+  <testcase name="testIsItemInPantry()" classname="cooked.logic.PantryControllerTest" time="0.001"/>
+  <testcase name="testConstructors()" classname="cooked.logic.PantryControllerTest" time="0.0"/>
+  <testcase name="testGetPantryItem()" classname="cooked.logic.PantryControllerTest" time="0.0"/>
+  <testcase name="testEditPantryItemQuantity()" classname="cooked.logic.PantryControllerTest" time="0.002"/>
+  <testcase name="testGetAllPantryItems()" classname="cooked.logic.PantryControllerTest" time="0.001"/>
+  <testcase name="testAddToPantry()" classname="cooked.logic.PantryControllerTest" time="0.001"/>
+  <testcase name="testGetIngredientsContaining()" classname="cooked.logic.PantryControllerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
